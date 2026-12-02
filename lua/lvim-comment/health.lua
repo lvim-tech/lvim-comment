@@ -110,7 +110,7 @@ function M.check()
     if ok_utils then
         health.ok("lvim-utils found (shared merge)")
     else
-        health.warn("lvim-utils not found — falling back to tbl_deep_extend for setup()")
+        health.error("lvim-utils not found — required: setup() merges options through it")
     end
 
     -- :checkhealth swaps its own scratch buffer in before the checks run, so the CURRENT

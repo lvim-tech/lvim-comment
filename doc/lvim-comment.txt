@@ -33,6 +33,17 @@ padded and unpadded markers, so `padding` round-trips either way.
 The built-in operator-pending `gc` (the comment-lines textobject, |o_gc|) is
 left alone — it composes with any operator (`dgc`, `ygc`).
 
+Requirements: Neovim >= 0.12 and lvim-utils (the shared merge). Optional:
+lvim-ts (installs treesitter parsers on demand). Install with lvim-installer
+or natively: >lua
+  vim.pack.add({
+      "https://github.com/lvim-tech/lvim-utils",
+      "https://github.com/lvim-tech/lvim-comment",
+  })
+<
+lvim-pack reads `lua/lvim-comment/pack.lua` and installs the required plugins by itself;
+other plugin managers do not, so list them.
+
 ==============================================================================
 2. SETUP                                        *lvim-comment-setup*
 >lua

@@ -56,6 +56,8 @@ require("lvim-installer").install("lvim-comment")
 
 ### Native (vim.pack)
 
+lvim-pack reads `lua/lvim-comment/pack.lua` and installs the required plugins by itself; other plugin managers do not, so list them.
+
 ```lua
 vim.pack.add({
     "https://github.com/lvim-tech/lvim-utils",
