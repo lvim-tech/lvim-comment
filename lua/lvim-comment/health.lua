@@ -171,6 +171,9 @@ function M.check()
                     pair.block and ('"%s"'):format(pair.block) or "- (blockwise falls back to linewise)"
                 )
             )
+        elseif vim.bo[bufnr].buftype ~= "" or vim.bo[bufnr].filetype == "" then
+            -- A scratch or unnamed buffer is not expected to have a comment syntax.
+            health.info("that buffer has no comment syntax (no filetype, or not a file) — open a file and re-run")
         else
             health.warn("nothing resolves in that buffer — no table row and its 'commentstring' is empty")
         end
