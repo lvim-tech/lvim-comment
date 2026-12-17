@@ -41,7 +41,7 @@ mappings here.
 
 ## Requirements
 
-- Neovim **>= 0.12**
+- Neovim **>= 0.13**
 - [lvim-utils](https://github.com/lvim-tech/lvim-utils) (required — shared `merge`)
 - [lvim-ts](https://github.com/lvim-tech/lvim-ts) (optional — installs treesitter
   parsers on demand; core `vim.treesitter` does the actual resolution)
